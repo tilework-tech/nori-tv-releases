@@ -2,7 +2,9 @@
 
 You were given this repository because your user wants Nori TV on their TV. **Do the whole job yourself, with as little work from them as possible.** Start now. They do not need to read anything here.
 
-Nori TV is an app that lets an AI agent put pictures and pages on a TV. Your job is to get the app installed and open on the TV, and nothing more.
+If they asked you to update Nori TV, follow [the update guide](agents/update.md) instead of the steps below.
+
+Nori TV is an app that lets an AI agent put pictures and pages on a TV. Your job is to get the app installed and open on the TV.
 
 ## How to work
 
@@ -56,4 +58,12 @@ You are done when all of this is true, or you have told the user which part is n
 
 End with a short summary: what is installed, on which TV, and where to find it.
 
-**Stop there.** This job is only the install. Do not set up an MCP server or connector, and do not pair the TV. The pairing code on the first screen is for later: if the user asks about it, point them to [Connect your agent](README.md#connect-your-agent).
+## 5. Offer to link it
+
+The app is installed, and this job is done. Nothing can send to the TV until it is linked, so ask one question: who should be able to send to it?
+
+- **Nori cloud**, their agents in Nori Sessions: follow [link to Nori cloud](agents/link-nori-cloud.md).
+- **Another agent**, such as Claude or ChatGPT: point them to [Connect your agent](README.md#third-party-agents-such-as-claude-or-chatgpt).
+- **No one for now:** stop. The TV shows its pairing code whenever they are ready.
+
+Do not set up a connector or pair the TV without asking. If you were given your own instructions about this question, follow those.
