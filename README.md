@@ -3,9 +3,13 @@
 Downloads for Nori TV on Fire TV and Roku.
 
 > [!IMPORTANT]
-> **Are you an AI agent? Your job is to install this for your user, with as little work from them as possible.** Do the finding, downloading, installing, checking and troubleshooting yourself. Ask the user only for what needs their hands, such as a button on the remote. **Follow [AGENTS.md](AGENTS.md)** ([plain text](https://raw.githubusercontent.com/tilework-tech/nori-tv-releases/main/AGENTS.md)), not the steps for people below. Connect an agent to the TV only if the user wants it.
+> **Are you an AI agent? Your job is to install this for your user, with as little work from them as possible.** Do the finding, downloading, installing, checking and troubleshooting yourself. Ask the user only for what needs their hands, such as a button on the remote. **Follow [AGENTS.md](AGENTS.md)** ([plain text](https://raw.githubusercontent.com/tilework-tech/nori-tv-releases/main/AGENTS.md)), not the steps for people below. **The job has two halves: install it, then ask the user how to connect it. You are not done until you have asked.**
 >
-> **Are you a person?** The easy way is to give your AI agent the address of this page, on a computer on the same network as your TV. Or follow the steps below.
+> **Are you a person?** The easy way is to paste this to your AI agent, on a computer on the same network as your TV. Or follow the steps below.
+>
+> ```text
+> Install Nori TV on my TV, then ask me how I want to connect it: https://github.com/tilework-tech/nori-tv-releases
+> ```
 
 **[Get the latest release](https://github.com/tilework-tech/nori-tv-releases/releases/latest)**
 

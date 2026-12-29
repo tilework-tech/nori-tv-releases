@@ -27,4 +27,6 @@ Follow the install step of the guide for the device. **Never uninstall the app t
 
 Confirm the new version, open the app and read its screen. A TV that had links must not show **Pair with this TV**. If it does, tell the user that the links were lost and offer to pair again.
 
-Then clean up as in the guide for the device.
+**If the TV has no links,** it cannot show anything yet. Send the question in [ask how to connect it](../AGENTS.md#4-ask-how-to-connect-it).
+
+**If it has links,** say in one line that it is up to date. If you had them turn on debugging, add: "Turn **ADB Debugging** off and restart the TV." Do not wait for it.

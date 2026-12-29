@@ -46,6 +46,8 @@ To see the screen, post `mysubmit=Screenshot` to `/plugin_inspect` with the same
 
 A TV without links shows **Pair with this TV** and an eight-character code. A TV that kept its links shows its latest picture or Settings. Either one means that the app works.
 
-## 5. Clean up
+## 5. Go back and ask the question
 
-Leave Developer Mode on. **Turning it off removes Nori TV.** Tell the user this, and that installing another sideloaded app replaces Nori TV.
+**You are not done. Now [ask how to connect it](../AGENTS.md#4-ask-how-to-connect-it).**
+
+Leave Developer Mode on. **Turning it off removes Nori TV,** and installing another sideloaded app replaces it. Tell the user this when you help them connect, not before the question.
