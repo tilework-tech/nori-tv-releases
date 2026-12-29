@@ -10,21 +10,53 @@ This repository holds release files and notes only. It does not contain the app'
 
 | TV | File | Needs |
 |---|---|---|
-| Fire TV | `nori-tv-prod.apk` | Android-based Fire OS 6 or newer. Fire TV devices that run Vega OS cannot install it. |
+| Fire TV | `nori-tv-prod.apk` | Fire OS 6 or newer. Fire TV devices that run Vega OS cannot install it. [Check yours](#check-your-fire-tv). |
 | Roku | `nori-tv-roku-prod.zip` | Roku OS 16 or newer |
+
+### Check your Fire TV
+
+On the TV, open **Settings → My Fire TV → About** and look at the software version. On some models, **My Fire TV** is called **Device**.
+
+- **Fire OS 6 or newer:** Nori TV works.
+- **A version that starts with "OS 1", without "Fire":** this is Vega OS, and Nori TV cannot be installed. The Fire TV Stick 4K Select and the 2026 Fire TV Stick HD run Vega OS.
 
 ### Fire TV
 
-1. On a computer, install [Android SDK Platform-Tools](https://developer.android.com/tools/releases/platform-tools) and download the APK.
-2. On the Fire TV, [turn on ADB Debugging](https://developer.amazon.com/docs/fire-tv/connecting-adb-to-device) and find its IP address under **About → Network**.
-3. With both on the same network, run these commands and approve the prompt on the TV:
+You need a computer on the same network as the TV.
+
+**On the TV**
+
+1. Open **Settings → My Fire TV → Developer Options**. If it is not there, open **About**, select the name of your Fire TV and press OK seven times. Then go back.
+2. Turn on **ADB Debugging**.
+3. Open **About → Network** and write down the IP address, such as `192.168.1.50`.
+
+**On the computer**
+
+1. Download [Android SDK Platform-Tools](https://developer.android.com/tools/releases/platform-tools) and unpack it. This gives you a folder named `platform-tools`.
+2. Download `nori-tv-prod.apk` from the [latest release](https://github.com/tilework-tech/nori-tv-releases/releases/latest) and move it into that folder.
+3. Open a terminal in that folder and connect to the TV, with your TV's IP address in place of `192.168.1.50`:
 
    ```sh
-   adb connect TV_IP:5555
-   adb -s TV_IP:5555 install -r nori-tv-prod.apk
+   ./adb connect 192.168.1.50:5555
    ```
 
-4. Open Nori TV, then turn ADB Debugging off.
+   On Windows, type `.\adb` instead of `./adb`, here and in step 5.
+4. The TV asks **Allow USB debugging?** Choose **OK**.
+5. Install Nori TV:
+
+   ```sh
+   ./adb -s 192.168.1.50:5555 install -r nori-tv-prod.apk
+   ```
+
+   `Success` means it is installed. If it says `unauthorized`, answer the question on the TV and run the command again.
+
+**Back on the TV**
+
+1. Open your full list of apps. Nori TV is new, so look near the end.
+2. Open Nori TV. It shows a pairing code for your agent.
+3. Turn **ADB Debugging** off again.
+
+If Nori TV opens again on Settings after you leave it with Back, press Back twice to leave.
 
 ### Roku
 
@@ -49,14 +81,14 @@ Follow the steps for the agent you use.
    - **Server URL:** `https://tv-mcp.noriagentic.com/mcp/connector`
    - **Auth Type:** OAuth. Leave the client ID empty.
 4. Approve the connector in your browser.
-5. On the TV, open **Settings → Show pairing code**.
+5. Find the pairing code on the TV. A TV without any links shows it as soon as Nori TV opens. Otherwise, open **Settings** and choose **Add new link**.
 6. Within 24 hours of approving, start a new private web chat in Nori. Ask your agent to pair the TV, and give it the code and a name for the connection.
 
 ### Third-party agents, such as Claude or ChatGPT
 
 1. In an agent that supports remote MCP servers with OAuth, add `https://tv-mcp.noriagentic.com/mcp/connector`.
 2. Choose OAuth and approve the connector in your browser.
-3. On the TV, open **Settings → Show pairing code**.
+3. Find the pairing code on the TV. A TV without any links shows it as soon as Nori TV opens. Otherwise, open **Settings** and choose **Add new link**.
 4. Within 24 hours of approving, ask your agent to pair the TV and give it the code.
 
 ## Check a download
