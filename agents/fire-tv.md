@@ -71,13 +71,13 @@ A TV without links shows **Pair with this TV** and an eight-character code. A TV
 
 If it says that it cannot reach the service, check the TV's own internet connection first.
 
-Tell the user where to find Nori TV later: in their full list of apps, near the end. They can move it to the front.
+If they ask where Nori TV is later: in their full list of apps, near the end. They can move it to the front.
 
-## 7. Clean up
+## 7. Go back and ask the question
 
-Run `adb disconnect TV_IP:5555` and ask the user to turn **ADB Debugging** off, unless it was on before you came. You cannot turn it off for them.
+Run `adb disconnect TV_IP:5555`. **You are not done. Now [ask how to connect it](../AGENTS.md#4-ask-how-to-connect-it).** Do not ask them to turn ADB off before that question.
 
-**Then try port 5555 again.** On some Fire TVs, the switch says off but the TV keeps accepting connections until it restarts. If the port is still open, ask the user to restart the TV under **Settings → My Fire TV → Restart**, and check that it is refused afterwards.
+**Turning ADB off comes dead last,** once the TV is connected, because you need it to troubleshoot. You cannot turn it off for them, and the TV keeps accepting connections until it restarts, even when the switch says off. So never wait for port 5555 to close. The restart is under **Settings → My Fire TV → Restart**.
 
 ## Without a computer
 

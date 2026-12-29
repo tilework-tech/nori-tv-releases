@@ -4,7 +4,15 @@ You were given this repository because your user wants Nori TV on their TV. **Do
 
 If they asked you to update Nori TV, follow [the update guide](agents/update.md) instead of the steps below.
 
-Nori TV is an app that lets an AI agent put pictures and pages on a TV. Your job is to get the app installed and open on the TV.
+Nori TV is an app that lets an AI agent put pictures and pages on a TV.
+
+> [!IMPORTANT]
+> # The job has two halves. Do both.
+>
+> 1. **Install** Nori TV and open it.
+> 2. **Ask the user how to connect it,** then help them do it.
+>
+> **An installed app that is not connected does nothing. THE JOB IS NOT DONE UNTIL YOU HAVE ASKED THE QUESTION IN [STEP 4](#4-ask-how-to-connect-it).** Never end on "it is installed". If you keep a task list, put step 4 on it now.
 
 ## How to work
 
@@ -48,27 +56,27 @@ Follow the guide for the device. If you cannot reach the TV, use [finding and re
 
 If you do not run on the user's own network, for example in a cloud session, you cannot install it from there. Say so at once. Offer the [install without a computer](agents/fire-tv.md#without-a-computer) for a Fire TV, or ask them to give this repository to an agent on a computer at home.
 
-## 4. Finish
+## 4. Ask how to connect it
 
-You are done when all of this is true, or you have told the user which part is not and why:
-
-- Nori TV is installed, and you confirmed its version on the TV.
-- It opens, and you saw its first screen.
-- Debugging that was turned on for this is off again, on a Fire TV or Android TV, and you checked that the TV refuses connections.
-
-## 5. Offer to connect it
-
-Nothing can send to the TV until it is connected. Send only this, as your last message, and wait for the answer:
+**First make sure that the app is installed and opens. If it does not, fix that before you go on.** The moment it is open on the TV, send this question. Turning ADB off comes later. Do not send any other message first, such as "Nori TV is installed". Do not start to watch or wait for anything. Send exactly this, with nothing after it:
 
 > **Nori TV is installed on [the TV's name]. One step left: how do you want to connect it?**
 > 1. Nori Sessions
 > 2. Something else
 
+If the app was already installed, or you cannot confirm some detail, send it all the same. Do not choose for them, and do not pair the TV before they answer.
+
+## 5. Connect it
+
 - **Nori Sessions**, their agents in the cloud: follow [link to Nori Sessions](agents/link-nori-cloud.md).
 - **Something else**, such as Claude or ChatGPT: ask which agent they use, then help them with [Connect your agent](README.md#third-party-agents-such-as-claude-or-chatgpt).
-- **If they do not want to connect it now,** stop. The TV shows its pairing code whenever they are ready.
+- **They do not want to connect it now:** that is fine. The TV shows its pairing code whenever they are ready.
 
-Do not set up a connector or pair the TV without asking. If you were given your own instructions about this question, follow those.
+**Turning ADB off comes dead last.** You need it to troubleshoot until the TV is connected. If you had them turn it on, make this the very last line of that message: "Last of all, once the TV is connected: turn **ADB Debugging** off and restart the TV." If it was on before you came, leave it to them. Do not wait for it or check it, unless they ask.
+
+## Before you send any message
+
+**Has the user been asked how to connect the TV? If the app is installed and the answer is no, your message must be that question.** This is also true when they write "done?" or "are we done?".
 
 ## Keep it short
 
@@ -76,5 +84,4 @@ The user is looking at their TV, not reading a report.
 
 - **Give only the next step.** Do not explain what could go wrong. Say "Tell me if you get stuck", and help if they do.
 - Report the result, not the steps. Leave out versions, addresses, checksums and what you did not change.
-- Your last message is at most three short lines. If debugging has to be turned off, that is one of them. If it was on before you came, say so in that line and leave it to them.
 - The app may offer an **Update** button right after an install. That is normal. Do not press it, and do not bring it up unless they ask.
