@@ -1,36 +1,37 @@
 # Link a TV to Nori cloud
 
-This lets the user's agents in Nori Sessions send to the TV. Nori TV must be installed and open first.
+This lets the user's agents in Nori Sessions send to the TV. An agent in a private Nori Sessions web chat does the pairing. You hand the user over to it.
 
-**Another agent finishes this.** Sessions pairs a TV only from a private web chat, so that the TV can show who paired it. You prepare the user and the TV. The agent in that chat does the rest.
+## Send this
 
-## What the user needs
+Make sure that the TV shows **Pair with this TV**. Then send exactly this, and nothing else:
 
-- A Nori account in an organization that uses Nori Sessions. They sign in at `https://ORGANIZATION.norisessions.com`. If they do not have one, say that this choice needs it, and stop.
-- A new **private web chat** there. Pairing does not work from Slack, from a shared chat or from a terminal.
+> 1. Open a new **private** chat in Nori Sessions, on the web.
+> 2. Paste this:
+>
+> ```text
+> Connect Nori TV from the MCP catalog (nori-tv) as my personal integration, and give me the link to approve it. If it is not in the catalog, use https://tv-mcp.noriagentic.com/mcp/connector with OAuth. Once I approve, ask me for the code on my TV and pair it right away. Then send the page at https://raw.githubusercontent.com/tilework-tech/nori-tv-releases/main/agents/welcome.html to the TV as HTML, exactly as it is, and switch the TV to its display.
+> ```
+>
+> 3. Approve the link it gives you, then type in the code on your TV when it asks.
+>
+> Jiro shows up on your TV when it works. Tell me if you get stuck.
 
-## What you do
+## Only if they get stuck
 
-1. Make sure that the TV shows **Pair with this TV** and a code. If it already has links, the user opens **Settings** in Nori TV and chooses **Add new link**.
-2. Give the user the message below to paste, in a block that is easy to copy.
-3. Tell them what comes next, in one or two sentences: they approve **Connect Nori TV** once in the browser, then type the code from the TV into the chat when that agent asks for it. A code lasts five minutes, and the TV then shows a new one.
+Do not explain any of this up front.
 
-```text
-Connect Nori TV and pair it with my TV.
+| Problem | Do |
+|---|---|
+| They do not have Nori Sessions | It needs an account in an organization that uses it. Offer "something else" instead |
+| They do not know the address | `https://ORGANIZATION.norisessions.com`, with the name of their organization |
+| The chat refuses to pair | It must be a private chat on the web. Slack, shared chats and terminals do not work |
+| The Nori TV tools are missing after they approve | Start a new private chat and paste: "Pair my Nori TV. Ask me for the code." |
+| It paired, but the TV does not show Jiro | Open Nori TV on the TV. If he is still not there, paste in the chat: "Send the welcome page again and switch the TV to its display." |
+| The code does not work | It lasts five minutes. Use the one on the TV now |
+| The TV shows no code | In Nori TV, open **Settings** and choose **Add new link** |
+| The chat cannot add the integration | Use the steps in [Connect your agent](../README.md#nori-sessions) |
 
-1. Check whether a Nori TV integration is already connected for me. If it is, use it.
-2. If not, add it as a personal MCP integration, with the "nori-tv" entry in the MCP catalog. If the catalog does not list it, add a custom server with integration ID "nori-tv", server URL https://tv-mcp.noriagentic.com/mcp/connector and OAuth sign-in, without a client ID.
-3. Give me the link to approve it, and wait until I have.
-4. Ask me for the eight-character code on my TV and a name for the connection. Then pair the TV at once, because a code lasts five minutes.
-5. Check that the TV is connected, and offer to send it a test picture.
+## When it works
 
-If the Nori TV tools are not available in this chat after I approve, tell me to start a new private web chat, and what to paste there.
-```
-
-**Leave the pairing code out of the message.** A code lasts five minutes, and the user first has to open the chat and approve the connector. By then the code would often be dead. The agent in the chat asks for the code on the TV when it is ready to use it, so you do not need it.
-
-## Check it
-
-When the user says that it is paired, and you can still reach the TV, read its screen. Settings lists the new link by the name they gave it. If the chat could not add the integration, use the steps for a person in [Connect your agent](../README.md#nori-sessions).
-
-If you asked the user to turn off debugging already, do not ask them to turn it on again just for this check. A picture on the TV is proof enough.
+The agent in the chat sends [a welcome page](welcome.html) with Jiro, and the TV shows it. That is the proof that the link works, so there is nothing for you to check. Do not ask them to turn debugging back on. Finish in one line.
