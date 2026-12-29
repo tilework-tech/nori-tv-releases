@@ -56,14 +56,23 @@ You are done when all of this is true, or you have told the user which part is n
 - It opens, and you saw its first screen.
 - Debugging that was turned on for this is off again, on a Fire TV or Android TV, and you checked that the TV refuses connections.
 
-End with a short summary: what is installed, on which TV, and where to find it.
+## 5. Offer to connect it
 
-## 5. Offer to link it
+Nothing can send to the TV until it is connected. Send only these two lines, and wait for the answer:
 
-The app is installed, and this job is done. Nothing can send to the TV until it is linked, so ask one question: who should be able to send to it?
+> Nori TV is installed on [the TV's name].
+> Connect it via Nori Cloud, something else, or neither?
 
-- **Nori cloud**, their agents in Nori Sessions: follow [link to Nori cloud](agents/link-nori-cloud.md).
-- **Another agent**, such as Claude or ChatGPT: point them to [Connect your agent](README.md#third-party-agents-such-as-claude-or-chatgpt).
-- **No one for now:** stop. The TV shows its pairing code whenever they are ready.
+- **Nori Cloud**, their agents in Nori Sessions: follow [link to Nori cloud](agents/link-nori-cloud.md).
+- **Something else**, such as Claude or ChatGPT: ask which agent they use, then help them with [Connect your agent](README.md#third-party-agents-such-as-claude-or-chatgpt).
+- **Neither:** stop. The TV shows its pairing code whenever they are ready.
 
 Do not set up a connector or pair the TV without asking. If you were given your own instructions about this question, follow those.
+
+## Keep it short
+
+The user is looking at their TV, not reading a report.
+
+- Report the result, not the steps. Leave out versions, addresses, checksums and what you did not change.
+- Your last message is at most three short lines. If debugging has to be turned off, that is one of them. If it was on before you came, say so in that line and leave it to them.
+- The app may offer an **Update** button right after an install. That is normal. Do not press it, and do not bring it up unless they ask.
