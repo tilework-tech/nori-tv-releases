@@ -61,15 +61,12 @@ You are done when all of this is true, or you have told the user which part is n
 Nothing can send to the TV until it is connected. Send only this, as your last message, and wait for the answer:
 
 > **Nori TV is installed on [the TV's name]. One step left: how do you want to connect it?**
-> 1. Nori CLI
-> 2. Nori Cloud
-> 3. Something else
-> 4. Neither
+> 1. Nori Sessions
+> 2. Something else
 
-- **Nori CLI:** leave this choice out unless you have the tool `link_nori_tv`. Read the code from the TV screen, or ask for it, then call the tool with the code and a short name for the TV. When it works, tell them that Jiro is on the TV, and to restart Nori CLI once before they send anything.
-- **Nori Cloud**, their agents in Nori Sessions: follow [link to Nori cloud](agents/link-nori-cloud.md).
+- **Nori Sessions**, their agents in the cloud: follow [link to Nori Sessions](agents/link-nori-cloud.md).
 - **Something else**, such as Claude or ChatGPT: ask which agent they use, then help them with [Connect your agent](README.md#third-party-agents-such-as-claude-or-chatgpt).
-- **Neither:** stop. The TV shows its pairing code whenever they are ready.
+- **If they do not want to connect it now,** stop. The TV shows its pairing code whenever they are ready.
 
 Do not set up a connector or pair the TV without asking. If you were given your own instructions about this question, follow those.
 
