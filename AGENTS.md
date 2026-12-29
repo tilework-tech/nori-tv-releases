@@ -73,6 +73,7 @@ Do not set up a connector or pair the TV without asking. If you were given your 
 
 The user is looking at their TV, not reading a report.
 
+- **Give only the next step.** Do not explain what could go wrong. Say "Tell me if you get stuck", and help if they do.
 - Report the result, not the steps. Leave out versions, addresses, checksums and what you did not change.
 - Your last message is at most three short lines. If debugging has to be turned off, that is one of them. If it was on before you came, say so in that line and leave it to them.
 - The app may offer an **Update** button right after an install. That is normal. Do not press it, and do not bring it up unless they ask.
