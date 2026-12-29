@@ -75,9 +75,9 @@ If they ask where Nori TV is later: in their full list of apps, near the end. Th
 
 ## 7. Go back and ask the question
 
-Run `adb disconnect TV_IP:5555`. **You are not done. Now [ask how to connect it](../AGENTS.md#4-ask-how-to-connect-it).** Do not bring up debugging before that question.
+Run `adb disconnect TV_IP:5555`. **You are not done. Now [ask how to connect it](../AGENTS.md#4-ask-how-to-connect-it).** Do not ask them to turn ADB off before that question.
 
-**About debugging, for later:** you cannot turn it off for them, and the TV keeps accepting connections until it restarts, even when the switch says off. So never wait for port 5555 to close. The restart is under **Settings → My Fire TV → Restart**.
+**Turning ADB off comes dead last,** once the TV is connected, because you need it to troubleshoot. You cannot turn it off for them, and the TV keeps accepting connections until it restarts, even when the switch says off. So never wait for port 5555 to close. The restart is under **Settings → My Fire TV → Restart**.
 
 ## Without a computer
 

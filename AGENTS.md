@@ -58,7 +58,7 @@ If you do not run on the user's own network, for example in a cloud session, you
 
 ## 4. Ask how to connect it
 
-**The moment the app is open on the TV, stop and send this question. It comes before everything else, turning debugging off included.** Do not send any other message first, such as "Nori TV is installed". Do not start to watch or wait for anything. Send exactly this, with nothing after it:
+**First make sure that the app is installed and opens. If it does not, fix that before you go on.** The moment it is open on the TV, send this question. Turning ADB off comes later. Do not send any other message first, such as "Nori TV is installed". Do not start to watch or wait for anything. Send exactly this, with nothing after it:
 
 > **Nori TV is installed on [the TV's name]. One step left: how do you want to connect it?**
 > 1. Nori Sessions
@@ -72,7 +72,7 @@ If the app was already installed, or you cannot confirm some detail, send it all
 - **Something else**, such as Claude or ChatGPT: ask which agent they use, then help them with [Connect your agent](README.md#third-party-agents-such-as-claude-or-chatgpt).
 - **They do not want to connect it now:** that is fine. The TV shows its pairing code whenever they are ready.
 
-**Debugging comes dead last.** You need it to troubleshoot until the TV is connected. If you had them turn it on, make this the very last line of that message: "Last of all, once the TV is connected: turn **ADB Debugging** off and restart the TV." If it was on before you came, leave it to them. Do not wait for it or check it, unless they ask.
+**Turning ADB off comes dead last.** You need it to troubleshoot until the TV is connected. If you had them turn it on, make this the very last line of that message: "Last of all, once the TV is connected: turn **ADB Debugging** off and restart the TV." If it was on before you came, leave it to them. Do not wait for it or check it, unless they ask.
 
 ## Before you send any message
 

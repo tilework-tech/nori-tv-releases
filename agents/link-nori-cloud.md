@@ -4,7 +4,7 @@ This lets the user's agents in Nori Sessions send to the TV. An agent in a priva
 
 ## Send this
 
-Make sure that the TV shows **Pair with this TV**. Then send exactly this. Add only the line about debugging from [step 5](../AGENTS.md#5-connect-it), if it applies:
+Make sure that the TV shows **Pair with this TV**. Then send exactly this. Add only the line about turning ADB off from [step 5](../AGENTS.md#5-connect-it), if it applies:
 
 > 1. Open a new **private** chat in Nori Sessions, on the web.
 > 2. Paste this:
