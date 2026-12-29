@@ -52,7 +52,7 @@ You are done when all of this is true, or you have told the user which part is n
 
 - Nori TV is installed, and you confirmed its version on the TV.
 - It opens, and you saw its first screen.
-- Debugging that was turned on for this is off again, on a Fire TV or Android TV.
+- Debugging that was turned on for this is off again, on a Fire TV or Android TV, and you checked that the TV refuses connections.
 
 End with a short summary: what is installed, on which TV, and where to find it.
 

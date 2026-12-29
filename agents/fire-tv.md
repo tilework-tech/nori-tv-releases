@@ -17,7 +17,7 @@ Use the `adb` that is installed. Otherwise unpack Google's Platform-Tools in a f
 
 ## 2. Make sure debugging is on
 
-[Find the TV](network.md), then try port 5555. If it is open, skip to step 3.
+[Find the TV](network.md), then try port 5555. If it is open, skip to step 3. An open port does not prove that the switch is on: `settings get global adb_enabled` gives `0` when it is off, once you are connected.
 
 If it is refused, ADB Debugging is off. **Nothing you can send over the network turns it on,** so take the user through it, one step at a time:
 
@@ -76,6 +76,8 @@ Tell the user where to find Nori TV later: in their full list of apps, near the 
 ## 7. Clean up
 
 Run `adb disconnect TV_IP:5555` and ask the user to turn **ADB Debugging** off, unless it was on before you came. You cannot turn it off for them.
+
+**Then try port 5555 again.** On some Fire TVs, the switch says off but the TV keeps accepting connections until it restarts. If the port is still open, ask the user to restart the TV under **Settings → My Fire TV → Restart**, and check that it is refused afterwards.
 
 ## Without a computer
 

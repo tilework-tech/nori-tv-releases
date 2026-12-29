@@ -59,7 +59,7 @@ You need a computer on the same network as the TV.
 
 1. Open your full list of apps. Nori TV is new, so look near the end.
 2. Open Nori TV. It shows a pairing code for your agent.
-3. Turn **ADB Debugging** off again.
+3. Turn **ADB Debugging** off again, then restart the TV. Some TVs keep accepting connections until they restart.
 
 If Nori TV opens again on Settings after you leave it with Back, press Back twice to leave.
 
