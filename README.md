@@ -35,6 +35,13 @@ A Roku holds one sideloaded app at a time, so this replaces any other.
 3. From a computer on the same network, open the address the Roku shows and sign in as `rokudev`.
 4. Upload the ZIP and choose **Install with ZIP**.
 
+## Connect your agent
+
+1. In an agent that supports remote MCP servers with OAuth, add `https://tv-mcp.noriagentic.com/mcp/connector`.
+2. Choose OAuth and approve the connector in your browser.
+3. On the TV, open **Settings → Show pairing code**.
+4. Within 24 hours of approving, ask your agent to pair the TV and give it the code.
+
 ## Check a download
 
 Download all of a release's files into one folder and run:
