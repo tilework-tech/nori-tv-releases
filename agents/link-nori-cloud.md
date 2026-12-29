@@ -27,7 +27,7 @@ Connect Nori TV and pair it with my TV.
 If the Nori TV tools are not available in this chat after I approve, tell me to start a new private web chat, and what to paste there.
 ```
 
-Do not ask the user for the code yourself, and do not put it in the message: it would expire on the way.
+**Leave the pairing code out of the message.** A code lasts five minutes, and the user first has to open the chat and approve the connector. By then the code would often be dead. The agent in the chat asks for the code on the TV when it is ready to use it, so you do not need it.
 
 ## Check it
 
