@@ -1,4 +1,4 @@
-# Link a TV to Nori cloud
+# Link a TV to Nori Sessions
 
 This lets the user's agents in Nori Sessions send to the TV. An agent in a private Nori Sessions web chat does the pairing. You hand the user over to it.
 
