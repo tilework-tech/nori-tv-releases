@@ -72,7 +72,7 @@ If the app was already installed, or you cannot confirm some detail, send it all
 - **Something else**, such as Claude or ChatGPT: ask which agent they use, then help them with [Connect your agent](README.md#third-party-agents-such-as-claude-or-chatgpt).
 - **They do not want to connect it now:** that is fine. The TV shows its pairing code whenever they are ready.
 
-**Debugging comes dead last.** If you had them turn it on, make this the very last line of that message: "Last of all, once the TV is connected: turn **ADB Debugging** off and restart the TV." If it was on before you came, leave it to them. Do not wait for it or check it, unless they ask.
+**Debugging comes dead last.** You need it to troubleshoot until the TV is connected. If you had them turn it on, make this the very last line of that message: "Last of all, once the TV is connected: turn **ADB Debugging** off and restart the TV." If it was on before you came, leave it to them. Do not wait for it or check it, unless they ask.
 
 ## Before you send any message
 
