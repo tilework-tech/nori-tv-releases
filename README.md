@@ -37,6 +37,22 @@ A Roku holds one sideloaded app at a time, so this replaces any other.
 
 ## Connect your agent
 
+Follow the steps for the agent you use.
+
+### Nori Sessions
+
+1. In your [Nori](https://noriagentic.com) dashboard, open **Integrations** and go to **MCPs**.
+2. If **Nori TV** is listed, select it. If not, select **Add custom server** and enter:
+   - **Integration ID:** `nori-tv`
+   - **Mode:** MCP
+   - **Server URL:** `https://tv-mcp.noriagentic.com/mcp/connector`
+   - **Auth Type:** OAuth. Leave the client ID empty.
+3. If you see **Who gets it**, choose **Personal**. Connect, then approve the connector in your browser.
+4. On the TV, open **Settings → Show pairing code**.
+5. Within 24 hours of approving, start a new private web chat in Nori. Ask your agent to pair the TV, and give it the code and a name for the connection.
+
+### Third-party agents, such as Claude or ChatGPT
+
 1. In an agent that supports remote MCP servers with OAuth, add `https://tv-mcp.noriagentic.com/mcp/connector`.
 2. Choose OAuth and approve the connector in your browser.
 3. On the TV, open **Settings → Show pairing code**.
