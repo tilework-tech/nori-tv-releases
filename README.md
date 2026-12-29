@@ -2,9 +2,14 @@
 
 Downloads for Nori TV on Fire TV and Roku.
 
+> [!IMPORTANT]
+> **Are you an AI agent? Your job is to install this for your user, with as little work from them as possible.** Do the finding, downloading, installing, checking and troubleshooting yourself. Ask the user only for what needs their hands, such as a button on the remote. **Follow [AGENTS.md](AGENTS.md)** ([plain text](https://raw.githubusercontent.com/tilework-tech/nori-tv-releases/main/AGENTS.md)), not the steps for people below. Installing the app is the whole job: connecting an agent to the TV is separate.
+>
+> **Are you a person?** The easy way is to give your AI agent the address of this page, on a computer on the same network as your TV. Or follow the steps below.
+
 **[Get the latest release](https://github.com/tilework-tech/nori-tv-releases/releases/latest)**
 
-This repository holds release files and notes only. It does not contain the app's source repository.
+This repository holds release files, notes and install guides. It does not contain the app's source repository.
 
 ## Install
 
