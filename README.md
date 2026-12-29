@@ -42,14 +42,15 @@ Follow the steps for the agent you use.
 ### Nori Sessions
 
 1. In your [Nori](https://noriagentic.com) dashboard, open **Integrations** and go to **MCPs**.
-2. If **Nori TV** is listed, select it. If not, select **Add custom server** and enter:
+2. If you see **Who gets it**, choose **Personal**.
+3. If **Nori TV** is listed, select it. If not, select **Add custom server**, fill in these fields and select **Connect**:
    - **Integration ID:** `nori-tv`
    - **Mode:** MCP
    - **Server URL:** `https://tv-mcp.noriagentic.com/mcp/connector`
    - **Auth Type:** OAuth. Leave the client ID empty.
-3. If you see **Who gets it**, choose **Personal**. Connect, then approve the connector in your browser.
-4. On the TV, open **Settings → Show pairing code**.
-5. Within 24 hours of approving, start a new private web chat in Nori. Ask your agent to pair the TV, and give it the code and a name for the connection.
+4. Approve the connector in your browser.
+5. On the TV, open **Settings → Show pairing code**.
+6. Within 24 hours of approving, start a new private web chat in Nori. Ask your agent to pair the TV, and give it the code and a name for the connection.
 
 ### Third-party agents, such as Claude or ChatGPT
 
